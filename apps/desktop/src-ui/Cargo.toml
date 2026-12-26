@@ -1,0 +1,59 @@
+[package]
+name = "vedora-pro-ui"
+version = "1.0.1"
+edition = "2024"
+license = "MIT"
+description = "Vedora Pro — 100% Pure-Rust WebAssembly (Leptos) frontend for the Tauri 2 Desktop PDF Studio"
+
+[dependencies]
+leptos = { version = "0.8", features = ["csr"] }
+wasm-bindgen = "0.2"
+wasm-bindgen-futures = "0.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde-wasm-bindgen = "0.6"
+js-sys = "0.3"
+console_error_panic_hook = "0.1"
+web-sys = { version = "0.3", features = [
+    "Window",
+    "Document",
+    "Element",
+    "ScrollIntoViewOptions",
+    "ScrollLogicalPosition",
+    "HtmlElement",
+    "HtmlInputElement",
+    "HtmlTextAreaElement",
+    "HtmlSelectElement",
+    "HtmlCanvasElement",
+    "CanvasRenderingContext2d",
+    "ImageData",
+    "TextMetrics",
+    "DomRect",
+    "KeyboardEvent",
+    "KeyboardEventInit",
+    "Event",
+    "HtmlDocument",
+    "MouseEvent",
+    "PointerEvent",
+    "WheelEvent",
+    "TouchEvent",
+    "TouchList",
+    "Touch",
+    "AddEventListenerOptions",
+    "EventTarget",
+    "Storage",
+    "CssStyleDeclaration",
+    "DomStringMap",
+    "Navigator",
+    "Response",
+    "File",
+    "FileList",
+    "FileReader",
+    "HtmlImageElement",
+] }
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
