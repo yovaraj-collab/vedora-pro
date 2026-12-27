@@ -1,21 +1,56 @@
 # Changelog
 
-## 1.0.1
+All notable changes to Vedora Pro, newest first.
 
-- Fixed: retyping a line could garble it when the PDF holds only the letters it uses. This affected PDFs with
-  Type 3 fonts, which Chrome sometimes makes, and PDFs from programs such as Inkscape
-- Fixed: a long heading on the left margin moved sideways when edited
-- Fixed: the edit box could open with its Apply button below the edge of the window
-- Android: works on phones with 16 KB memory pages, which Google Play requires
-- Store packages: an .aab for Google Play and an .msix for the Microsoft Store
+## 1.0.4 (27 December 2026)
 
-## 1.0.0
+For Windows, Linux and Android. Windows and Linux also get everything from 1.0.2 and 1.0.3.
 
-First Vedora Pro release, based on Paperbat 1.1.5.
+### Changed
+- The home menu and the signature window say "device" instead of "computer", in all languages, so they also fit phones.
 
-- Vedora Pro name, icon, colours and an About screen with the author, support link and licence
-- Android app: opens files from other apps, saves back to the original file, prints, and has a phone layout
-- Portable and installer versions for Windows and Linux
-- Smaller builds. The self-updater is gone, because it would have installed Paperbat over Vedora Pro
+## 1.0.3 (27 December 2026)
 
-Paperbat's own history is in [docs/UPSTREAM-CHANGELOG.md](docs/UPSTREAM-CHANGELOG.md).
+Released for Android only.
+
+### Fixed
+- Pages are sharp on phones and other high-density screens. They were drawn at a lower resolution and stretched.
+
+### Changed
+- Pages are prepared for the screen faster.
+
+## 1.0.2 (27 December 2026)
+
+Released for Android only.
+
+### Fixed
+- Pinching to zoom a document no longer zooms the whole app window with it.
+
+## 1.0.1 (27 December 2026)
+
+### Fixed
+- Retyping a line no longer garbles it in PDFs that store only the letters they use. This affected some PDFs made by
+  Chrome and by programs such as Inkscape.
+- A long heading on the left margin stays in place when you edit it.
+- The edit box always opens with its Apply button in view.
+
+### Added
+- Support for Android phones with 16 KB memory pages, which Google Play requires.
+- Packages for Google Play (`.aab`) and the Microsoft Store (`.msix`).
+
+## 1.0.0 (26 December 2026)
+
+First release of Vedora Pro, based on [Paperbat](https://github.com/TargetZero1/paperbat) 1.1.5.
+
+### Added
+- Vedora Pro name, icon and colours, and an About screen with the author, support link and licence.
+- An Android app that opens files from other apps, saves back to the original file, prints, and has a phone layout.
+- Installer and portable versions for Windows and Linux.
+
+### Changed
+- Smaller downloads for Windows and Linux than Paperbat 1.1.5.
+
+### Removed
+- Paperbat's self-updater, because it would have installed Paperbat over Vedora Pro.
+
+Changes made before Vedora Pro are in [Paperbat's own changelog](docs/UPSTREAM-CHANGELOG.md).
