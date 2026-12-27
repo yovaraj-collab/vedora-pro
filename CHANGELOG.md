@@ -2,6 +2,17 @@
 
 All notable changes to Vedora Pro, newest first.
 
+## 1.0.5 (27 December 2026)
+
+For Windows and Linux.
+
+### Added
+- Snip to Clipboard: press C, or click the scissors in the toolbar, and drag a box on a page. That part is copied as a sharp picture, ready to paste into another program. It is drawn from the PDF itself at 300 or 600 dpi, whatever the zoom, and can also be saved as a PNG file.
+
+### Fixed
+- A page keeps its shape while it is rotated but not applied yet. It was drawn stretched.
+- An image pasted on a later page lands in view. It was placed at the bottom of the page.
+
 ## 1.0.4 (27 December 2026)
 
 For Windows, Linux and Android. Windows and Linux also get everything from 1.0.2 and 1.0.3.

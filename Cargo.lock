@@ -3395,7 +3395,7 @@ dependencies = [
 
 [[package]]
 name = "pdf-core"
-version = "1.0.4"
+version = "1.0.5"
 dependencies = [
  "base64 0.23.1",
  "flate2",
@@ -5510,10 +5510,11 @@ dependencies = [
 
 [[package]]
 name = "vedora-pro"
-version = "1.0.4"
+version = "1.0.5"
 dependencies = [
  "arboard",
  "base64 0.23.1",
+ "gtk",
  "image",
  "pdf-core",
  "serde",
@@ -5526,7 +5527,7 @@ dependencies = [
 
 [[package]]
 name = "vedora-pro-cli"
-version = "1.0.4"
+version = "1.0.5"
 dependencies = [
  "base64 0.23.1",
  "clap",

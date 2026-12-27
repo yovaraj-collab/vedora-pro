@@ -31,6 +31,7 @@ Click a line, retype it and save. This is the real app, editing a contract.
 | **Protect** | Lock with a password, or redact so the text is really gone |
 | **Convert** | Export to Word, Markdown, HTML or images, and turn images and Word files into PDF |
 | **Check** | Compress, compare two versions, and check a file before printing |
+| **Snip** | Copy any part of a page as a sharp picture, up to 600 dpi (Windows and Linux) |
 
 It speaks 18 languages and has dark and light themes. Scanning and text recognition (OCR) are only on Windows and Linux.
 On Linux, OCR uses Tesseract if it is installed.
@@ -57,7 +58,7 @@ Files for the app stores: `...-google-play.aab` and `...-microsoft-store.msix`.
 2. Press **Run workflow**. It builds every version on GitHub's computers.
 3. When it is done, open the run. The files are at the bottom, under **Artifacts**.
 
-To publish a public release instead, create a release with a tag such as `v1.0.4`. The files are added to it.
+To publish a public release instead, create a release with a tag such as `v1.0.5`. The files are added to it.
 
 **Android signing.** Android only accepts an update signed with the same key as the first version. Add two repository
 secrets under **Settings > Secrets and variables > Actions**: `VEDORA_KEYSTORE_BASE64` (the key file, base64-encoded) and
