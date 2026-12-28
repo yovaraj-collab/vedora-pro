@@ -2,6 +2,7 @@
 
 Vedora Pro is built from [Paperbat](https://github.com/TargetZero1/paperbat) (MIT, see `LICENSE`) and the Rust packages below.
 Each package is available with its full licence text at `https://crates.io/crates/<name>`.
+`hayro-font` and `hayro-interpret` are used as changed copies. The changes are listed in `vendor/README.md`, and the licences are next to the copies.
 
 | Package | Version | Licence |
 |---|---|---|

@@ -1014,7 +1014,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "d045de693cb712d0b22c6a64be5b953f67b3ce00ab5ad3dd5d8b441886ab8e1a"
 dependencies = [
  "quote",
- "syn 2.0.119",
+ "syn 3.0.10",
 ]
 
 [[package]]
@@ -2085,8 +2085,6 @@ dependencies = [
 [[package]]
 name = "hayro-font"
 version = "0.6.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7280853684e279fa21a972f6d7da39df7a4833a055c27fa5af95412b721a6c08"
 dependencies = [
  "bitflags",
  "hayro-cmap",
@@ -2101,8 +2099,6 @@ dependencies = [
 [[package]]
 name = "hayro-interpret"
 version = "0.10.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "dfbe7770c59913e595be4ac3b3b05b1330d3dd9a36506f79aa38f6d42bf87d5b"
 dependencies = [
  "bitflags",
  "hayro-cmap",
@@ -3395,7 +3391,7 @@ dependencies = [
 
 [[package]]
 name = "pdf-core"
-version = "1.0.5"
+version = "1.0.7"
 dependencies = [
  "base64 0.23.1",
  "flate2",
@@ -3403,6 +3399,7 @@ dependencies = [
  "hayro",
  "image",
  "lopdf",
+ "memchr",
  "ocrs",
  "p12-keystore",
  "p256",
@@ -3414,6 +3411,7 @@ dependencies = [
  "serde",
  "serde_json",
  "sha2",
+ "skrifa 0.50.0",
  "thiserror 2.0.24",
  "unicode-bidi",
  "unicode-normalization",
@@ -5510,7 +5508,7 @@ dependencies = [
 
 [[package]]
 name = "vedora-pro"
-version = "1.0.5"
+version = "1.0.7"
 dependencies = [
  "arboard",
  "base64 0.23.1",
@@ -5527,7 +5525,7 @@ dependencies = [
 
 [[package]]
 name = "vedora-pro-cli"
-version = "1.0.5"
+version = "1.0.7"
 dependencies = [
  "base64 0.23.1",
  "clap",

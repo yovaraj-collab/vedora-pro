@@ -58,7 +58,7 @@ Files for the app stores: `...-google-play.aab` and `...-microsoft-store.msix`.
 2. Press **Run workflow**. It builds every version on GitHub's computers.
 3. When it is done, open the run. The files are at the bottom, under **Artifacts**.
 
-To publish a public release instead, create a release with a tag such as `v1.0.5`. The files are added to it.
+To publish a public release instead, create a release with a tag such as `v1.0.7`. The files are added to it.
 
 **Android signing.** Android only accepts an update signed with the same key as the first version. Add two repository
 secrets under **Settings > Secrets and variables > Actions**: `VEDORA_KEYSTORE_BASE64` (the key file, base64-encoded) and
@@ -87,6 +87,7 @@ cargo tauri android build --apk --target aarch64
 | Folder | Contents |
 |---|---|
 | `crates/pdf-core` | The PDF engine (Rust) |
+| `vendor` | Two parts of the PDF engine with small additions, see `vendor/README.md` |
 | `apps/desktop/src-ui` | The screens (Rust, compiled to WebAssembly) |
 | `apps/desktop/src-tauri` | The Windows, Linux and Android app around them |
 | `apps/desktop/src-tauri/android` | Android-only parts (Kotlin) |

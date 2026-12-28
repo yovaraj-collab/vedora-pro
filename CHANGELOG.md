@@ -2,6 +2,26 @@
 
 All notable changes to Vedora Pro, newest first.
 
+## 1.0.7 (28 December 2026)
+
+For Android, Windows and Linux. Windows and Linux also get everything from 1.0.6.
+
+### Fixed
+- Pinching to zoom holds the page under your fingers. The spot between the two fingers stays there while you zoom, and the page follows when you move both fingers. Before, the page drifted away.
+- Linux: a pinch on a touchpad zooms the page at the pointer. It enlarged the whole window.
+- Windows: pinches on a touchpad are now passed on to the page.
+- Ctrl and the mouse wheel zoom at the pointer. The zoom buttons and keys keep the middle of the window in place.
+- Zooming with Ctrl over a menu or panel no longer changes the size of the whole app.
+
+## 1.0.6 (27 December 2026)
+
+Released for Android only.
+
+### Fixed
+- Text is no longer missing when its font isn't stored in the PDF. Chinese, Japanese, Korean, Hebrew and other scripts, and letters such as ě, ł and ą, are now drawn with the fonts of the device.
+- Marks that a PDF describes without a picture of them are shown: squares, circles, lines, arrows, polygons, drawings, highlights, underlines, strikethroughs and text boxes. They were left out.
+- PDFs with the new Brotli compression open and show their pages.
+
 ## 1.0.5 (27 December 2026)
 
 For Windows and Linux.

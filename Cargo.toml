@@ -5,10 +5,10 @@ members = [
     "apps/cli",
     "apps/desktop/src-tauri",
 ]
-exclude = ["apps/desktop/src-ui"]
+exclude = ["apps/desktop/src-ui", "vendor"]
 
 [workspace.package]
-version = "1.0.5"
+version = "1.0.7"
 edition = "2024"
 license = "MIT"
 
@@ -26,6 +26,11 @@ rayon = "1.10"
 flate2 = "1"
 unicode-bidi = "0.3"
 unicode-normalization = "0.1"
+
+# Copies with a few additions, listed in vendor/README.md.
+[patch.crates-io]
+hayro-font = { path = "vendor/hayro-font" }
+hayro-interpret = { path = "vendor/hayro-interpret" }
 
 [profile.release]
 opt-level = "z"
