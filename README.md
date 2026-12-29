@@ -50,7 +50,6 @@ All files are on the [releases page](../../releases/latest).
 | Linux, 64-bit | `...-linux-x64.deb` or `.rpm` | `...-linux-x64-portable.tar.xz`, or `.AppImage` (large, brings everything with it) |
 | Android 10 or later | `...-android-arm64.apk` | |
 
-Files for the app stores: `...-google-play.aab` and `...-microsoft-store.msix`.
 
 ## Build the downloads on GitHub
 
