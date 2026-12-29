@@ -2,6 +2,23 @@
 
 All notable changes to Vedora Pro, newest first.
 
+## 1.0.8 (30 December 2026)
+
+For Windows and Linux.
+
+### Added
+- At the first start, Vedora Pro asks whether it should be your default PDF app. It asks only once. Windows then opens its settings, where you confirm the choice. You can still change it later from the menu.
+- PDF files have an icon of their own: a page with the small Vedora Pro logo in the corner. It shows on Windows once Vedora Pro is the default PDF app. Many Linux desktops keep the icon of their own theme.
+
+### Changed
+- Every PDF opens at 100%, on its first page. It opened at 120%, and a second PDF took over the zoom and the scroll position of the first. Going back to a tab shows it as you left it.
+- 100% is the real size now, the same as in Edge and Chrome. Pages were a quarter smaller at 100% before.
+
+### Fixed
+- Enter presses the selected button in a dialog. It scrolled the pages behind it.
+- Linux: the portable versions can be set as the default PDF app.
+- Windows: the version for the Microsoft Store opens its own page in the default apps settings.
+
 ## 1.0.7 (28 December 2026)
 
 For Android, Windows and Linux. Windows and Linux also get everything from 1.0.6.

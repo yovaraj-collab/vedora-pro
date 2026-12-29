@@ -58,7 +58,7 @@ Files for the app stores: `...-google-play.aab` and `...-microsoft-store.msix`.
 2. Press **Run workflow**. It builds every version on GitHub's computers.
 3. When it is done, open the run. The files are at the bottom, under **Artifacts**.
 
-To publish a public release instead, create a release with a tag such as `v1.0.7`. The files are added to it.
+To publish a public release instead, create a release with a tag such as `v1.0.8`. The files are added to it.
 
 **Android signing.** Android only accepts an update signed with the same key as the first version. Add two repository
 secrets under **Settings > Secrets and variables > Actions**: `VEDORA_KEYSTORE_BASE64` (the key file, base64-encoded) and
