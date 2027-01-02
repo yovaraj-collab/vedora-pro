@@ -46,10 +46,11 @@ All files are on the [releases page](../../releases/latest).
 
 | System | Installer | Portable |
 |---|---|---|
-| Windows 10 or 11, 64-bit | `...-windows-x64-setup.exe` | `...-windows-x64-portable`, an `.exe` or a `.zip` |
+| Windows 10 or 11, 64-bit | `...-windows-x64-setup`, an `.exe` or a `.zip` | `...-windows-x64-portable`, an `.exe` or a `.zip` |
 | Linux, 64-bit | `...-linux-x64.deb` or `.rpm` | `...-linux-x64-portable.tar.xz`, or `.AppImage` (large, brings everything with it) |
 | Android 10 or later | `...-android-arm64.apk` | |
 
+Files for the app stores: `...-google-play.aab` and `...-microsoft-store.msix`.
 
 ## Build the downloads on GitHub
 
@@ -57,15 +58,15 @@ All files are on the [releases page](../../releases/latest).
 2. Press **Run workflow**. It builds every version on GitHub's computers.
 3. When it is done, open the run. The files are at the bottom, under **Artifacts**.
 
-To publish a public release instead, create a release with a tag such as `v1.0.8`. The files are added to it.
+To publish a public release instead, create a release with a tag such as `v1.0.10`. The files are added to it.
 
 **Android signing.** Android only accepts an update signed with the same key as the first version. Add two repository
 secrets under **Settings > Secrets and variables > Actions**: `VEDORA_KEYSTORE_BASE64` (the key file, base64-encoded) and
 `VEDORA_KEYSTORE_PASSWORD`. Never upload the key file itself. Without them the APK still installs, but each build has a
 different signature.
 
-**Microsoft Store.** Copy the three values from **Partner Center > your app > Product identity** into
-`packaging/msix/identity.json` before you build, or the Store will refuse the `.msix`. Microsoft signs it for you.
+**Microsoft Store.** `packaging/msix/identity.json` holds the three values from **Partner Center > Vedora Pro > Product
+identity**. Upload the `.msix` under **Packages**. Microsoft signs it for you.
 
 ## Build on your own computer
 

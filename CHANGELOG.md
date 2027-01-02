@@ -2,6 +2,28 @@
 
 All notable changes to Vedora Pro, newest first.
 
+## 1.0.10 (2 January 2027)
+
+For Windows, Linux and Android.
+
+### Fixed
+- The Pages panel showed a line of program code under every page, and its button for moving a page down did nothing.
+- All tools showed the name of a temporary copy after an edit. It shows the name of your file again.
+
+### Added
+- Windows: a package for the Microsoft Store.
+
+## 1.0.9 (31 December 2026)
+
+For Android.
+
+### Added
+- Share button: send the open PDF to another app, such as email, a messenger or cloud storage, with the share screen of Android. It is sent under its own file name, with your latest changes, also when they aren't saved yet.
+- Several PDFs shared to Vedora Pro at once all open. Before, only single ones did.
+
+### Changed
+- A second PDF opens on its first page. It took over the scroll position of the first. Going back to a tab shows the place where you left it.
+
 ## 1.0.8 (30 December 2026)
 
 For Windows and Linux.
